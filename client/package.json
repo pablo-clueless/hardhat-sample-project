@@ -3,8 +3,8 @@
   "private": true,
   "version": "0.0.0",
   "scripts": {
-    "dev": "node init && vite --port 3010",
-    "build": "node init && vite build",
+    "dev": "node initiate && vite --port 3010",
+    "build": "node initiate && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
